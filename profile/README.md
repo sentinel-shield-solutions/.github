@@ -7,6 +7,10 @@ We are a cybersecurity company in Dubai Silicon Oasis, serving organisations acr
 | [**LeakSeek AI**](https://ssshield.ai/leak-seek/) | Finds your leaked logins, infected machines, lookalike domains and ransomware leak posts, and ranks them by risk |
 | [**BlindSpot**](https://ssshield.ai/blindspot/) | Assesses Active Directory from one read-only account: 80 core checks, attack paths to Domain Admin and a grade from A to F |
 
+![BlindSpot overview: a grade, four risk areas and a route to Domain Admins with its fix](blindspot-overview.png)
+
+*BlindSpot, the overview. Test lab with invented accounts.*
+
 We also run [penetration tests, red team exercises, security audits and ISO 27001 preparation](https://ssshield.ai/services/).
 
 ## Free tools
